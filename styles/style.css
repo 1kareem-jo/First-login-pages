@@ -1,0 +1,157 @@
+body{
+    margin : 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    scroll-behavior: smooth;
+}
+#container, .side{
+    min-width: 500px;
+    min-height: 400px;
+    border: 2px solid white;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    animation: shadow 6s infinite;
+    text-align: center;
+    padding: 10px;
+    margin-top: 100px;
+}
+#container:hover, .side:hover{
+    backdrop-filter: blur(0.5px);
+    transition-duration: 0.5s;
+}
+h1{
+    text-shadow:0 0 5px white;
+    text-transform: capitalize;
+    font-style: oblique;
+}
+.form-group{
+    height: 100%;
+    margin-bottom: 15px;
+    text-align: left;
+}
+label{
+    font-size: larger;
+    text-transform: capitalize;
+    font-style: oblique;
+    display: block;
+    margin-bottom: 5px;
+}
+input{
+    width: 100%;
+    padding: 2px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    font-size: medium;
+}
+button{
+    width: 40%;
+    height: 30px;
+     text-transform: capitalize;
+    font-size: large;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    font-style: oblique;
+    font-family:'Times New Roman', Times, serif;
+    border-radius: 10px;
+}
+ input:focus{
+    background: linear-gradient(to right, white, lightblue)
+}
+button:hover{
+    background-color: lightblue;
+    color: black;
+    transition-duration: 0.5s
+}
+#container .icons{
+    position: absolute;
+}
+.icons i{
+    position: relative;
+    top: -29px;
+    right: -465px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+#forgotPasswordForm, #forgotPassword {
+    font-size: large;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+#forgotPassword {
+    color: rgba(19, 11, 11, 0.678);
+    text-shadow: darkblue 0 0 1px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#forgotPassword:hover {
+     font-size: 1.3rem;
+    transition-duration:0.5s;
+}
+#signUpForm{
+    margin-top: 40px;
+}
+#signUpForm p{
+    font-size: larger;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+#signUpForm span{
+    color: darkred;
+    text-decoration: underline;
+    cursor: pointer;
+}
+span:hover{
+    font-size: 1.3rem;
+    transition-duration:0.5s;
+}
+fieldset{
+    display: flex;
+    gap: 5px;
+    text-align: center;
+    align-items: center;
+}
+fieldset input{
+    width: 50px;
+}
+fieldset legend{
+    font-size: x-large;
+    text-transform: capitalize;
+}
+@keyframes shadow{
+    0%{ box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.842);}
+    5%{ box-shadow: 0 0 10px 6px rgba(255, 255, 255, 0.678);}
+    10%{ box-shadow: 0 0 15px 7px rgba(255, 255, 255, 0.623);}
+    15%{ box-shadow: 0 0 20px 8px rgba(255, 255, 255, 0.568);}
+    20%{ box-shadow: 0 0 25px 9px rgba(255, 255, 255, 0.534);}
+    25%{ box-shadow: 0 0 30px 10px rgba(255, 255, 255, 0.486);}
+    50%{ box-shadow: 0 0 35px 10px rgba(255, 255, 255, 0.445);}
+    55%{ box-shadow: 0 0 40px 10px rgba(255, 255, 255, 0.404);}
+    60%{ box-shadow: 0 0 40px 9px rgba(255, 255, 255, 0.397);}
+    65%{ box-shadow: 0 0 35px 8px rgba(255, 255, 255, 0.459);}
+    70%{ box-shadow: 0 0 30px 7px rgba(255, 255, 255, 0.459);}
+    75%{ box-shadow: 0 0 25px 6px rgba(255, 255, 255, 0.5);}
+    80%{ box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.589);}
+    85%{ box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.575);}
+    90%{ box-shadow: 0 0 10px 5px rgba(255, 255, 255, 0.678);}
+    95%{ box-shadow: 0 0 5px 5px rgba(255, 255, 255, 0.76);}
+    100%{ box-shadow: 0 0 5px 5px white;}
+}
+@media only screen and (max-width: 600px){
+    #container, .side{
+        min-width: 300px;
+        min-height: 400px;
+        margin-top: 50px;
+    }
+    .icons i{
+        right: -280px;
+    }
+}   

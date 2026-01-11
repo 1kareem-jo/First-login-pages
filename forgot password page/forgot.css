@@ -1,0 +1,125 @@
+/*configuration for body: backgroud, height, centering etc*/
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, rgba(0, 0, 255, 0.651), rgba(0, 0, 0, 0.877) 70%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    scroll-behavior: smooth;
+    font-weight: bold;
+}
+/*container configration*/
+#container {
+    background: rgba(255, 255, 255, 0.137);
+    backdrop-filter: blur(0px);
+    width: 500px;
+    height: 400px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
+}
+/*heading configration*/
+h1 {
+    text-transform: capitalize;
+    text-align: center;
+    color: white;
+    text-shadow: black 1px 1px 2px;
+}
+/*forms configration*/
+#resetForm {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    height: 100%;
+    padding: 10px;
+    align-items: center;
+}
+/*label + input configration*/
+.group {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    justify-items: center;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    text-transform: capitalize;
+    font-size: x-large;
+    color: whitesmoke;
+    text-shadow: black 1px 1px 3px;
+}
+
+input {
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: medium;
+    padding-left: 10px;
+}
+/*adding a background for input:focus*/
+input:focus{
+    background: linear-gradient(90deg, white, lightblue);
+}
+/*edit the position of the icon */
+#icons {
+    position: absolute;
+}
+#icons i {
+    position: relative;
+     top: 19px;
+    right: -440px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: black;
+    text-shadow: none;
+}
+/*icon hover effect*/
+#icons i:hover {
+    color: blue;
+    transition-duration: 0.3s;
+}
+/*link configration*/
+a {
+    text-decoration: none;
+    position: relative;
+    left: -20px;
+}
+/*button conifgration*/
+button {
+    width: 190%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    font-size: x-large;
+    text-transform: capitalize;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/*button  hover effect*/
+button:hover {
+    background: linear-gradient(160deg, white 5%, blue);
+    text-shadow: white 2px 2px 4px;
+    transition-duration: 0.2s;
+}
+/*cursor configration*/
+#custom-cursor {
+    width: 20px;
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.397);
+    box-shadow: 0 0 5px  rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    position: absolute;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/style.css">
+    <title>log in</title>
+</head>
+
+<body>
+    <div id="container">
+        <h1>login</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">email</label>
+                <input type="email" name="email" id="email" placeholder="example.@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">password</label>
+                <input type="password" name="password" id="passwordInput" placeholder="password" required>
+                <div class="icons">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+            </div>
+            <button type="submit">log in </button>
+            <div id="signUpForm">
+                <p>dont have an account? <span id="signUp">creat account!</span></p>
+            </div>
+            <div id="forgotPasswordForm">
+                <p>forgot password? <span id="forgotPassword">reset password</span></p>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="script.js"></script>
+<script src="https://kit.fontawesome.com/ff0e17583f.js" crossorigin="anonymous"></script>
+
+</html>

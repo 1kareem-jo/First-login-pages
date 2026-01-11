@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+    <div class="side back">
+        <h1>sign up</h1>
+        <form id="signUpForm">
+            <div class="form-group">
+                <label for="text">first name</label>
+                <input type="text" name="text" id="name" required placeholder="first name">
+            </div>
+            <div class="form-group">
+                <label for="text">last name</label>
+                <input type="text" name="text" id="name" required placeholder="last name">
+            </div>
+            <div class="form-group">
+                <label for="email">email</label>
+                <input type="email" name="email" id="" placeholder="example@gmail.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+                <label for="birth">birth</label>
+                <input type="date" name="birth" id="birth" required>
+            </div>
+            <div class="form-group">
+                <fieldset>
+                    <legend>gender :</legend>
+                    <input type="radio" name="gender" id="male" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" value="female" name="gender" id="female">
+                    <label for="female">female</label>
+                </fieldset>
+            </div>
+            <div class="form-group">
+                <label for="password">password</label>
+                <input type="password" name="password" id="passwordInput" required placeholder="creat password">
+                <div class="icons">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="password">confirm password</label>
+                <input type="password" name="password" id="passwordInput" required placeholder="confirm password">
+            </div>
+            <button type="submit">creat account</button>
+            <div id="signUpForm">
+                <p>already have an account? <span id="log">sign in!</span></p>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="script1.js"></script>
+<script src="https://kit.fontawesome.com/ff0e17583f.js" crossorigin="anonymous"></script>
+</html>
